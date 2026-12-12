@@ -5,7 +5,7 @@ package MagLev "MagneticLevitation"
   annotation (preferredView="info",
     version="2.3.0",
     versionDate="2023-11-22",
-    uses(Modelica(version="4.0.0")),
+    uses(Modelica(version="4.1.0")),
     Documentation(info="<html>
 <p>
 This is a library dealing with magnetic levitation of a permanent magnet and its control.

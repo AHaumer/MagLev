@@ -1,4 +1,4 @@
-﻿within MagLev.UsersGuide;
+within MagLev.UsersGuide;
 class References "References"
   extends Modelica.Icons.References;
   annotation (preferredView="info",Documentation(info="<html>

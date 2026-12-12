@@ -27,7 +27,8 @@ algorithm
   cropped := predict - min(max(predict, yMin), yMax);
   x := pre_x + Ts/Ti*
       (if antiWindup == AntiWindup.BackCalc then (e - cropped/kp)
-       else (if abs(cropped) > small then 0 else e));
+        else
+            (if abs(cropped) > small then 0 else e));
   y := min(max(kp*e + kp*x + kFF*ff, yMin), yMax);
   annotation (Documentation(info="<html>
 <p>
