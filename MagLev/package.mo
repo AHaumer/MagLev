@@ -3,8 +3,8 @@ package MagLev "MagneticLevitation"
   import Modelica.Units.SI;
 
   annotation (preferredView="info",
-    version="2.3.0",
-    versionDate="2023-11-22",
+    version="2.3.1",
+    versionDate="2026-12-14",
     uses(Modelica(version="4.1.0")),
     Documentation(info="<html>
 <p>
